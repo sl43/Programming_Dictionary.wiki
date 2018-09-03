@@ -1,0 +1,2 @@
+You’ll store values in variables with an assignment statement. An assignment statement consists of a variable name, an equal sign (called the assignment operator), and the value to be stored. If you enter the assignment statement spam = 42, then a variable named spam will have the integer value 42 stored in it.
+--Credit: https://automatetheboringstuff.com/chapter1/#calibre_link-103
